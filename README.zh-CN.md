@@ -4,7 +4,7 @@
 
 # wickrunAI · 灯芯AI
 
-**一个工作空间，调度你所有的 AI**
+**别把自己押在一家 AI 上。让 AI 组成团队替你干活。**
 
 [![Version](https://img.shields.io/badge/version-7.16.0-1f6feb)](https://github.com/lifishard/wickrunAI-releases/releases)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-lightgrey.svg)](LICENSE)
@@ -26,7 +26,11 @@
 
 ## 这是什么
 
-灯芯AI 把你用的 AI 放进同一个应用，支持 Windows、macOS、Linux、网页和 Android。你接入自己的模型账号，以及已经在用的 AI 应用，比如 Claude Code 和 Codex，在同一处使用它们。账号、订阅和费用仍由各服务商管理。
+模型每几个月换一次王，你的工作不该跟着搬家。wickrunAI 把你已经在用的 AI 放进同一个地方——自己的 key、已付费的订阅、Claude Code 和 Codex、本地模型——让它们像团队一样协作：同一段对话，多个模型接力，换模型上文还在。
+
+不用改变你的习惯。账户照旧，用法照旧，历史也能一起带过来。先像聊天一样开始；事情复杂了，wickrunAI 会自己用上工具、一步步做完，交付前逐项检查，不会「看起来做完了」。在手机上交代一句，回来看结果。
+
+对话默认端到端加密。账户和账单仍在各家服务商那边。
 
 ## 它帮你解决什么
 
