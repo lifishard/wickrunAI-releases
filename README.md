@@ -4,9 +4,9 @@
 
 # wickrunAI · 灯芯AI
 
-**Stop betting on one AI. Run an AI team.**
+**One workspace to orchestrate all your AI.**
 
-[![Version](https://img.shields.io/badge/version-7.16.0-1f6feb)](https://github.com/lifishard/wickrunAI-releases/releases)
+[![Version](https://img.shields.io/badge/version-7.17.1-1f6feb)](https://github.com/lifishard/wickrunAI-releases/releases)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-lightgrey.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-lightgrey)](https://github.com/lifishard/wickrunAI-releases/releases/latest)
 
@@ -26,11 +26,7 @@
 
 ## What it is
 
-Models change leaders every few months. Your work shouldn't have to move with them. wickrunAI brings the AI you already use into one place — your own keys, your subscriptions, Claude Code and Codex, local models — and makes them work as a team: one conversation, many models, nothing lost when you switch.
-
-You don't have to change how you work. Keep your accounts, keep your habits, bring your history with you. Start by just chatting; when a task needs more, wickrunAI picks up the tools, runs it step by step, and checks the result before calling it done. Hand it off from your phone and come back to the answer.
-
-Your conversations are end-to-end encrypted by default. Your accounts and bills stay with each provider.
+wickrunAI puts all the AI you use into one app, on Windows, macOS, Linux, the web and Android. You connect your own model accounts and the AI apps you already use, such as Claude Code and Codex, and work with all of them in one place. Your accounts, subscriptions and bills stay with each provider.
 
 ## What it does for you
 
